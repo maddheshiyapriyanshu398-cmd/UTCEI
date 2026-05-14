@@ -1,0 +1,9 @@
+{
+  "name": "UTCEI Educational App",
+  "description": "Premium educational app for Uma Technical & Computer Educational Institute with AI search, video classes, and student/admin dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
